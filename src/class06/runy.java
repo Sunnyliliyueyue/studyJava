@@ -16,12 +16,12 @@ public class runy {
             leftArr[i] = leftMax;
         }
 
-            for (int j=height.length-1; j>=0;j--){
-                if (rightMax < height[j]) {
-                    rightMax = height[j];
-                }
-                rightArr[j] = rightMax;
+        for (int j=height.length-1; j>=0;j--){
+            if (rightMax < height[j]) {
+                rightMax = height[j];
             }
+            rightArr[j] = rightMax;
+        }
 
 
         for (int i=0; i<leftArr.length; i++){
